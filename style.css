@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+header {
+    background: linear-gradient(45deg, #4e73df, #1cc88a);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.projects {
+    background-color: white;
+}
+
+.card {
+    background-color: #e2e6ea;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 8px;
+}
+
+.contact {
+    background-color: #f8f9fc;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
